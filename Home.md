@@ -1,0 +1,2 @@
+General documentation on this mod with all the information on tools, things, machines, etc.
+WARNING!!! I'm not a robot.Therefore, documentation updates will be infrequent and will almost always be outdated. I'm sorry, I'm trying.
